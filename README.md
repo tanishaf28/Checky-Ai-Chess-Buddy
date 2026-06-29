@@ -7,6 +7,7 @@
 ![No Dependencies](https://img.shields.io/badge/AI%20App-Zero%20Dependencies-success)
 
 Two ways to play chess in this repo, one of them plays back.
+Play withAI CHECKY Here: https://tanishaf28.github.io/Checky-Ai-Chess-Buddy/checky-ai-chess-buddy/
 
 | | [**AI Chess**](#-ai-chess-the-main-event) | [Classic Chess](#-classic-chess-app) |
 |---|---|---|
